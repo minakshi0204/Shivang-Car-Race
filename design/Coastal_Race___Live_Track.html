@@ -1,0 +1,663 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coastal Race — Coastal Grand Prix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ff5cad3d9b04a335===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#BA0035',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E21E49',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAFD',
+        'light-on-background': '#171C1F',
+        'light-surface': '#F6FAFD',
+        'light-surface-dim': '#D6DBDD',
+        'light-surface-bright': '#F6FAFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F4F7',
+        'light-surface-container': '#EAEEF1',
+        'light-surface-container-high': '#E5E9EC',
+        'light-surface-container-highest': '#DFE3E6',
+        'light-on-surface': '#171C1F',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2C3134',
+        'light-inverse-on-surface': '#EDF1F4',
+        'light-inverse-primary': '#B7C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#68001A',
+        'dark-secondary-container': '#CC003C',
+        'dark-on-secondary-container': '#FFDCDC',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1416',
+        'dark-on-background': '#DFE3E6',
+        'dark-surface': '#0F1416',
+        'dark-surface-dim': '#0F1416',
+        'dark-surface-bright': '#353A3C',
+        'dark-surface-container-lowest': '#0A0F11',
+        'dark-surface-container-low': '#171C1F',
+        'dark-surface-container': '#1B2023',
+        'dark-surface-container-high': '#262B2D',
+        'dark-surface-container-highest': '#313538',
+        'dark-on-surface': '#DFE3E6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DFE3E6',
+        'dark-inverse-on-surface': '#2C3134',
+        'dark-inverse-primary': '#2151DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Mona Sans"', 'sans-serif'],
+        'headline': ['"Mona Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;700&amp;family=Mona+Sans:wght@700;800&amp;family=Reddit+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased select-none">
+  <div class="min-h-screen w-full max-w-lg mx-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-sm justify-between">
+
+    <!-- Game Title & Developer Credit -->
+    <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+      <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Car Racing Game</span>
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">by Shivang Singh Chauhan</span>
+    </div>
+
+    <!-- Top Telemetry HUD -->
+    <header class="rounded-lg bg-light-surface-container-lowest p-gutter-sm shadow-sm border border-light-outline-variant flex flex-col gap-gutter-xs">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span id="pos-badge" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary text-light-on-secondary shrink-0 tabular-nums">
+            <span id="pos-text" class="font-label text-label-sm" data-design-text-token="label-sm">1st</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span id="hud-driver-name" class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Maya</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">vs Turbo CPU</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div class="flex flex-col items-end">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Overtakes</span>
+            <span id="hud-overtakes" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0</span>
+          </div>
+
+          <div class="flex flex-col items-end">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Speed</span>
+            <span id="hud-speed" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">142 km/h</span>
+          </div>
+
+          <button id="pause-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pause race" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="pause-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Distance Progress & Nitro Quiz Timer -->
+      <div class="flex items-center gap-gutter-sm">
+        <div class="flex-1 h-2 rounded-full bg-light-surface-container overflow-hidden">
+          <div id="race-progress-bar" class="h-full rounded-full bg-light-primary w-1/4 transition-transform duration-state-change"></div>
+        </div>
+        <span id="hud-quiz-timer" class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">Nitro 10s</span>
+        <span id="hud-distance" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="mono-sm">250/1000m</span>
+      </div>
+    </header>
+
+    <!-- Center 3-Lane Top-Down Race Track -->
+    <main class="relative flex-1 flex items-center justify-center min-h-0">
+      <div class="relative w-full h-full min-h-[440px] rounded-lg overflow-hidden shadow-md border border-light-outline-variant bg-light-inverse-surface flex items-center justify-center">
+        <canvas id="race-canvas" class="w-full h-full block"></canvas>
+
+        <!-- Status Callout Pill (Overtake / Nitro / Penalty) -->
+        <div id="overtake-toast" class="hidden absolute top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-light-secondary text-light-on-secondary shadow-md pointer-events-none">
+          <span id="toast-text" class="font-label text-label-sm" data-design-text-token="label-sm">+1 Overtake!</span>
+        </div>
+
+        <!-- 10-Second Nitro Math Quiz Overlay (Non-blocking bottom banner) -->
+        <div id="math-quiz-card" class="hidden absolute bottom-3 left-3 right-3 rounded-lg bg-light-surface-container-lowest/95 p-gutter-sm shadow-md border border-light-outline-variant flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+              <span>Free Nitro Boost Quiz</span>
+            </span>
+            <span id="quiz-question" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">14 × 6 = ?</span>
+          </div>
+          <div id="quiz-options" class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" class="quiz-opt py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md tabular-nums hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">84</button>
+            <button type="button" class="quiz-opt py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md tabular-nums hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">78</button>
+            <button type="button" class="quiz-opt py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md tabular-nums hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">92</button>
+          </div>
+        </div>
+
+        <!-- Pause Overlay -->
+        <div id="pause-overlay" class="hidden absolute inset-0 bg-light-scrim/60 flex items-center justify-center p-gutter-lg">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest p-gutter-lg shadow-md flex flex-col items-center text-center gap-gutter-md w-full max-w-xs">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Race Paused</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Catch your breath or jump back onto the coastal track.</p>
+            <div class="flex items-center gap-gutter-sm w-full">
+              <button id="resume-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">Resume</span>
+              </button>
+              <a href="../start-grid/StartGrid.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="flex-1 inline-flex items-center justify-center px-gutter-md py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg">
+                <span data-design-text-token="label-lg">Exit</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Tactile Left / Right Steering Dock -->
+    <footer class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+      <button id="steer-left-btn" data-component-id="button-steer" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm py-3.5 px-gutter-lg rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-sm hover:bg-light-surface-container active:scale-95 active:bg-light-primary active:text-light-on-primary transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        <span class="font-headline text-title-lg" data-design-text-token="title-lg">Left</span>
+      </button>
+
+      <button id="steer-right-btn" data-component-id="button-steer" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm py-3.5 px-gutter-lg rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-sm hover:bg-light-surface-container active:scale-95 active:bg-light-primary active:text-light-on-primary transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="font-headline text-title-lg" data-design-text-token="title-lg">Right</span>
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      let driverName = params.get('driver') || '';
+      let carColor = params.get('color') || '';
+      if (!driverName) {
+        try { driverName = localStorage.getItem('cgp_driver_name') || 'Maya'; } catch (e) { driverName = 'Maya'; }
+      }
+      if (!carColor) {
+        try { carColor = localStorage.getItem('cgp_car_color') || '#1D4ED8'; } catch (e) { carColor = '#1D4ED8'; }
+      }
+      document.getElementById('hud-driver-name').textContent = driverName;
+
+      const canvas = document.getElementById('race-canvas');
+      const ctx = canvas.getContext('2d');
+      const posText = document.getElementById('pos-text');
+      const overtakesEl = document.getElementById('hud-overtakes');
+      const speedEl = document.getElementById('hud-speed');
+      const distanceEl = document.getElementById('hud-distance');
+      const quizTimerEl = document.getElementById('hud-quiz-timer');
+      const progressBar = document.getElementById('race-progress-bar');
+      const overtakeToast = document.getElementById('overtake-toast');
+      const toastText = document.getElementById('toast-text');
+      const mathQuizCard = document.getElementById('math-quiz-card');
+      const quizQuestionEl = document.getElementById('quiz-question');
+      const quizOptionBtns = document.querySelectorAll('.quiz-opt');
+      const pauseBtn = document.getElementById('pause-btn');
+      const pauseIcon = document.getElementById('pause-icon');
+      const pauseOverlay = document.getElementById('pause-overlay');
+      const resumeBtn = document.getElementById('resume-btn');
+      const leftBtn = document.getElementById('steer-left-btn');
+      const rightBtn = document.getElementById('steer-right-btn');
+
+      const RACE_DISTANCE = 1000;
+      const LANES = 3;
+
+      let paused = false;
+      let finished = false;
+      let startTime = performance.now();
+      let lastTime = performance.now();
+      let scrollOffset = 0;
+
+      // 10-second math quiz state (tables 10 to 20)
+      let quizCountdown = 10;
+      let quizActive = false;
+      let currentAnswer = 0;
+
+      const player = {
+        lane: 1,
+        xRatio: 0.5,
+        targetXRatio: 0.5,
+        dist: 18,
+        speed: 145,
+        cruiseSpeed: 185,
+        nitroSpeed: 240,
+        maxReached: 185,
+        overtakes: 0,
+        bumpTimer: 0,
+        nitroTimer: 0,
+        penaltyTimer: 0
+      };
+
+      const cpu = {
+        lane: 2,
+        xRatio: 0.78,
+        targetXRatio: 0.78,
+        dist: 12,
+        speed: 152,
+        aiTimer: 0
+      };
+
+      const traffic = [
+        { lane: 0, xRatio: 0.22, relY: -180, speed: 78, color: '#F59E0B', passed: false },
+        { lane: 1, xRatio: 0.50, relY: -360, speed: 84, color: '#0D9488', passed: false },
+        { lane: 2, xRatio: 0.78, relY: -540, speed: 74, color: '#64748B', passed: false }
+      ];
+
+      function laneToXRatio(lane) {
+        return 0.22 + lane * 0.28;
+      }
+
+      function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.max(320, Math.floor(rect.width * dpr));
+        canvas.height = Math.max(420, Math.floor(rect.height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function steer(dir) {
+        if (paused || finished) return;
+        player.lane = Math.max(0, Math.min(LANES - 1, player.lane + dir));
+        player.targetXRatio = laneToXRatio(player.lane);
+      }
+
+      leftBtn.addEventListener('click', function () { steer(-1); });
+      rightBtn.addEventListener('click', function () { steer(1); });
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        overtakeToast.classList.remove('hidden');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(function () {
+          overtakeToast.classList.add('hidden');
+        }, 1100);
+      }
+
+      function launchMathQuiz() {
+        const table = 10 + Math.floor(Math.random() * 11); // 10 to 20
+        const mult = 2 + Math.floor(Math.random() * 9);    // 2 to 10
+        currentAnswer = table * mult;
+        quizQuestionEl.textContent = table + ' × ' + mult + ' = ?';
+
+        const distractors = new Set([currentAnswer]);
+        while (distractors.size < 3) {
+          const offset = (Math.floor(Math.random() * 5) + 1) * (Math.random() < 0.5 ? -2 : 2);
+          const candidate = currentAnswer + offset;
+          if (candidate > 0) distractors.add(candidate);
+        }
+        const choices = Array.from(distractors).sort(function () { return Math.random() - 0.5; });
+        quizOptionBtns.forEach(function (btn, idx) {
+          btn.textContent = String(choices[idx]);
+          btn.dataset.val = String(choices[idx]);
+        });
+        quizActive = true;
+        mathQuizCard.classList.remove('hidden');
+      }
+
+      function answerQuiz(val) {
+        if (!quizActive) return;
+        quizActive = false;
+        mathQuizCard.classList.add('hidden');
+        quizCountdown = 10;
+        if (Number(val) === currentAnswer) {
+          player.nitroTimer = 3.5;
+          player.penaltyTimer = 0;
+          player.speed = player.nitroSpeed;
+          player.maxReached = Math.max(player.maxReached, player.nitroSpeed);
+          showToast('Correct! Nitro Boost!');
+        } else {
+          player.nitroTimer = 0;
+          player.penaltyTimer = 2.5;
+          player.speed = Math.max(85, player.speed - 55);
+          showToast('Wrong! Speed Decreased');
+        }
+      }
+
+      quizOptionBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          answerQuiz(btn.dataset.val);
+        });
+      });
+
+      window.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') steer(-1);
+        if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') steer(1);
+        if (e.key === ' ') togglePause();
+        if (quizActive && (e.key === '1' || e.key === '2' || e.key === '3')) {
+          const idx = Number(e.key) - 1;
+          if (quizOptionBtns[idx]) answerQuiz(quizOptionBtns[idx].dataset.val);
+        }
+      });
+
+      function togglePause() {
+        if (finished) return;
+        paused = !paused;
+        pauseOverlay.classList.toggle('hidden', !paused);
+        pauseIcon.textContent = paused ? 'play_arrow' : 'pause';
+        if (!paused) lastTime = performance.now();
+      }
+
+      pauseBtn.addEventListener('click', togglePause);
+      resumeBtn.addEventListener('click', togglePause);
+
+      function drawCar(cx, cy, w, h, bodyColor, stripeColor, label, isPlayer, hasNitro) {
+        ctx.save();
+        ctx.translate(cx, cy);
+
+        // Nitro exhaust flame
+        if (hasNitro) {
+          ctx.fillStyle = '#F97316';
+          ctx.beginPath();
+          ctx.moveTo(-8, h / 2);
+          ctx.lineTo(0, h / 2 + 18 + Math.random() * 8);
+          ctx.lineTo(8, h / 2);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        // Shadow
+        ctx.fillStyle = 'rgba(0,0,0,0.28)';
+        ctx.beginPath();
+        ctx.roundRect(-w / 2 + 3, -h / 2 + 4, w, h, 8);
+        ctx.fill();
+
+        // Car body
+        ctx.fillStyle = bodyColor;
+        ctx.beginPath();
+        ctx.roundRect(-w / 2, -h / 2, w, h, 8);
+        ctx.fill();
+
+        // Racing stripe
+        if (stripeColor) {
+          ctx.fillStyle = stripeColor;
+          ctx.fillRect(-3, -h / 2 + 2, 6, h - 4);
+        }
+
+        // Windshield
+        ctx.fillStyle = '#0F172A';
+        ctx.beginPath();
+        ctx.roundRect(-w / 2 + 5, -h / 4, w - 10, h * 0.24, 4);
+        ctx.fill();
+
+        // Headlights
+        ctx.fillStyle = '#FEF08A';
+        ctx.fillRect(-w / 2 + 4, -h / 2 + 1, 6, 4);
+        ctx.fillRect(w / 2 - 10, -h / 2 + 1, 6, 4);
+
+        // Name directly on the car roof/hood
+        if (label) {
+          ctx.font = '700 10px Commissioner, sans-serif';
+          ctx.textAlign = 'center';
+          const shortLabel = label.length > 10 ? label.slice(0, 9) + '…' : label;
+          const tagW = Math.max(40, ctx.measureText(shortLabel).width + 10);
+          ctx.fillStyle = isPlayer ? 'rgba(15, 23, 42, 0.88)' : 'rgba(186, 0, 53, 0.92)';
+          ctx.beginPath();
+          ctx.roundRect(-tagW / 2, 2, tagW, 16, 6);
+          ctx.fill();
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillText(shortLabel, 0, 13);
+        }
+
+        ctx.restore();
+      }
+
+      function update(dt) {
+        if (paused || finished) return;
+
+        // 10-second Nitro Math Quiz countdown
+        if (!quizActive) {
+          quizCountdown -= dt;
+          if (quizCountdown <= 0) {
+            launchMathQuiz();
+          }
+          quizTimerEl.textContent = 'Nitro ' + Math.max(1, Math.ceil(quizCountdown)) + 's';
+        } else {
+          quizTimerEl.textContent = 'Quiz!';
+        }
+
+        // Automatic acceleration, nitro, and penalty
+        if (player.nitroTimer > 0) {
+          player.nitroTimer -= dt;
+          player.speed = player.nitroSpeed;
+        } else if (player.penaltyTimer > 0) {
+          player.penaltyTimer -= dt;
+          player.speed = Math.max(85, player.speed - 20 * dt);
+        } else if (player.bumpTimer > 0) {
+          player.bumpTimer -= dt;
+          player.speed = Math.max(95, player.speed - 35 * dt);
+        } else {
+          // Auto-accelerate toward cruiseSpeed
+          player.speed = Math.min(player.cruiseSpeed, player.speed + 24 * dt);
+        }
+
+        player.xRatio += (player.targetXRatio - player.xRatio) * Math.min(1, dt * 12);
+        player.dist += (player.speed / 12) * dt;
+        scrollOffset = (scrollOffset + player.speed * 2.2 * dt) % 64;
+
+        // CPU AI steering & pace
+        cpu.aiTimer -= dt;
+        if (cpu.aiTimer <= 0) {
+          cpu.aiTimer = 0.65;
+          const aheadInLane = traffic.some(function (t) {
+            return t.lane === cpu.lane && t.relY < 0 && t.relY > -160;
+          });
+          if (aheadInLane) {
+            const options = [0, 1, 2].filter(function (l) { return l !== cpu.lane; });
+            cpu.lane = options[Math.floor(Math.random() * options.length)];
+            cpu.targetXRatio = laneToXRatio(cpu.lane);
+          }
+        }
+        cpu.xRatio += (cpu.targetXRatio - cpu.xRatio) * Math.min(1, dt * 9);
+        cpu.dist += (cpu.speed / 12) * dt;
+
+        // Traffic movement & overtaking
+        const h = canvas.clientHeight;
+        traffic.forEach(function (t) {
+          t.relY += (player.speed - t.speed) * 1.9 * dt;
+
+          if (!t.passed && t.relY > 56) {
+            t.passed = true;
+            player.overtakes += 1;
+            overtakesEl.textContent = String(player.overtakes);
+            showToast('+1 Overtake!');
+          }
+
+          // Collision check
+          if (Math.abs(t.relY) < 48 && Math.abs(t.xRatio - player.xRatio) < 0.11) {
+            player.bumpTimer = 0.45;
+            t.relY -= 60;
+          }
+
+          // Recycle traffic car ahead
+          if (t.relY > h * 0.45) {
+            t.relY = -h * 0.85 - Math.random() * 180;
+            t.lane = Math.floor(Math.random() * LANES);
+            t.xRatio = laneToXRatio(t.lane);
+            t.passed = false;
+          }
+        });
+
+        // Update HUD
+        const playerLeading = player.dist >= cpu.dist;
+        posText.textContent = playerLeading ? '1st' : '2nd';
+        speedEl.textContent = Math.round(player.speed) + ' km/h';
+        const clampedDist = Math.min(RACE_DISTANCE, Math.round(player.dist));
+        distanceEl.textContent = clampedDist + '/' + RACE_DISTANCE + 'm';
+        progressBar.style.width = Math.min(100, Math.round((player.dist / RACE_DISTANCE) * 100)) + '%';
+
+        // Finish check
+        if (player.dist >= RACE_DISTANCE || cpu.dist >= RACE_DISTANCE) {
+          finished = true;
+          const elapsed = ((performance.now() - startTime) / 1000).toFixed(1);
+          const winner = player.dist >= cpu.dist ? driverName : 'Turbo CPU';
+          try {
+            localStorage.setItem('cgp_last_result', JSON.stringify({
+              driver: driverName,
+              color: carColor,
+              winner: winner,
+              overtakes: player.overtakes,
+              time: elapsed,
+              topSpeed: Math.round(player.maxReached)
+            }));
+          } catch (err) {}
+          window.location.href = '../finish-podium/FinishPodium.html?driver=' +
+            encodeURIComponent(driverName) +
+            '&color=' + encodeURIComponent(carColor) +
+            '&winner=' + encodeURIComponent(winner) +
+            '&overtakes=' + player.overtakes +
+            '&time=' + elapsed +
+            '&topSpeed=' + Math.round(player.maxReached);
+        }
+      }
+
+      function render() {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        const roadLeft = w * 0.08;
+        const roadW = w * 0.84;
+
+        // Coastal grass shoulders
+        ctx.fillStyle = '#86EFAC';
+        ctx.fillRect(0, 0, w, h);
+
+        // Asphalt road
+        ctx.fillStyle = '#2C3134';
+        ctx.fillRect(roadLeft, 0, roadW, h);
+
+        // Curbs
+        ctx.fillStyle = '#E2E8F0';
+        ctx.fillRect(roadLeft, 0, 6, h);
+        ctx.fillRect(roadLeft + roadW - 6, 0, 6, h);
+
+        // Dashed lane dividers
+        ctx.fillStyle = '#F8FAFC';
+        for (let lane = 1; lane < LANES; lane++) {
+          const lx = roadLeft + (roadW / LANES) * lane;
+          for (let y = -64 + scrollOffset; y < h; y += 64) {
+            ctx.fillRect(lx - 2, y, 4, 34);
+          }
+        }
+
+        const playerY = h * 0.68;
+
+        // Traffic cars
+        traffic.forEach(function (t) {
+          drawCar(w * t.xRatio, playerY + t.relY, 34, 58, t.color, null, null, false, false);
+        });
+
+        // Turbo CPU rival
+        const cpuRelY = (player.dist - cpu.dist) * 14;
+        if (cpuRelY > -h && cpuRelY < h) {
+          drawCar(w * cpu.xRatio, playerY + cpuRelY, 38, 64, '#E11D48', '#FFFFFF', 'CPU', false, false);
+        }
+
+        // Player car (chosen color + user name on car + nitro flame)
+        drawCar(w * player.xRatio, playerY, 38, 64, carColor, '#FFFFFF', driverName, true, player.nitroTimer > 0);
+      }
+
+      function loop(now) {
+        const dt = Math.min(0.05, (now - lastTime) / 1000);
+        lastTime = now;
+        update(dt);
+        render();
+        requestAnimationFrame(loop);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+      render();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+
+
+</body></html>
